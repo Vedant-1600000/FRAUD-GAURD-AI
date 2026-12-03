@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-03T11:46:58+00:00",
+  "best_model": "XGBoost",
+  "selection_criterion": "highest cross-validated PR-AUC (average precision)",
+  "dataset": {
+    "rows_raw": 284807,
+    "duplicates_removed": 1081,
+    "rows_clean": 283726,
+    "fraud_count": 473,
+    "fraud_rate": 0.001667101358352777,
+    "train_rows": 226980,
+    "test_rows": 56746
+  },
+  "settings": {
+    "smote_ratio": 0.1,
+    "test_size": 0.2,
+    "random_state": 42,
+    "decision_threshold": 0.5,
+    "tune_rows": 40000,
+    "n_iter": 4,
+    "risk_low_max": 30,
+    "risk_medium_max": 70
+  },
+  "versions": {
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1",
+    "imbalanced-learn": "0.14.2"
+  }
+}
